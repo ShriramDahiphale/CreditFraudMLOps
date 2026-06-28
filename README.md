@@ -95,12 +95,6 @@ curl -X POST "http://127.0.0.1:8000/predict" \
 - How MLflow helps compare experiments.
 - How FastAPI turns a model into a usable service.
 
-## Suggested Final GitHub Description
-
-```text
-End-to-end MLOps pipeline for credit card fraud detection with imbalanced ML, MLflow experiment tracking, FastAPI inference, Docker, and CI testing.
-```
-
 ## Next Improvements
 
 See `PROJECT_ROADMAP.md` for a step-by-step plan to make this project placement-ready.
