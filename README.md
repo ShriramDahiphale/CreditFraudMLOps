@@ -2,7 +2,6 @@
 
 End-to-end machine learning project for detecting fraudulent credit card transactions on imbalanced data. The project includes data validation, preprocessing, model training, experiment tracking, evaluation, model packaging, API serving, Docker support, and CI tests.
 
-## Why This Is Resume-Ready
 
 - Handles a realistic imbalanced classification problem.
 - Tracks experiments and metrics with MLflow.
@@ -84,13 +83,10 @@ curl -X POST "http://127.0.0.1:8000/predict" \
 └── requirements.txt
 ```
 
-## Resume Bullets
-
 - Built an end-to-end MLOps pipeline for credit card fraud detection using Scikit-learn, SMOTE, MLflow, and FastAPI.
 - Improved fraud detection on imbalanced transaction data using class balancing and threshold-aware evaluation with ROC-AUC, PR-AUC, recall, precision, and F1-score.
 - Containerized the inference service with Docker and added CI tests through GitHub Actions for reproducible deployment.
 
-## Interview Talking Points
 
 - Why accuracy is misleading for fraud detection.
 - Why recall and PR-AUC matter more than raw accuracy.
